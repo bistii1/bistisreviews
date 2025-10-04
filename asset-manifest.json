@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/bistisreviews/static/css/main.f855e6bc.css",
+    "main.js": "/bistisreviews/static/js/main.82b04aa8.js",
+    "static/js/453.ac1155ef.chunk.js": "/bistisreviews/static/js/453.ac1155ef.chunk.js",
+    "static/media/logo.svg": "/bistisreviews/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/bistisreviews/index.html",
+    "main.f855e6bc.css.map": "/bistisreviews/static/css/main.f855e6bc.css.map",
+    "main.82b04aa8.js.map": "/bistisreviews/static/js/main.82b04aa8.js.map",
+    "453.ac1155ef.chunk.js.map": "/bistisreviews/static/js/453.ac1155ef.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.82b04aa8.js"
+  ]
+}
